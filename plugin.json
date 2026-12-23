@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "denote.time-tracking",
   "name": "Time tracking",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Use a timer, countdowns, and alarms alongside note time tracking, summaries, and auditable session exports.",
   "publisher": {
     "name": "Denote",
